@@ -1,4 +1,4 @@
-## Read "[Architecting Information For An Open Source Citizenry ![link-external][icon-octicon-link-external]][ia18-slideshare-url]" on SlideShare now.
+## "[Architecting Information For An Open Source Citizenry ![link-external][icon-octicon-link-external]][ia18-slideshare-url]" on SlideShare.
 
 [!["Architecting Information For An Open Source Citizenry" slideshare cover][ia18-slideshare-image]][ia18-slideshare-url]
 
