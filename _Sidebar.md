@@ -1,4 +1,4 @@
-<a href="Home" title="Back to Wiki Home"><img align="bottom" alt="home" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg"> Home</a>
+<a href="Home" title="Back to Wiki Home"><img align="bottom" alt="Wiki home" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Wiki</a>
 
 ### Open government
 
